@@ -1,10 +1,10 @@
 # lord-research-public-health
 
-Six agent skills for a population-health project, on top of the 128-skill research pipeline: genomic surveillance, field epidemiology, clustered and repeated-measures analysis in R, health-data machine learning, and modelling-paper writing.
+Six agent skills for a population-health project, on top of the shared research pipeline: genomic surveillance, field epidemiology, clustered and repeated-measures analysis in R, health-data machine learning, and modelling-paper writing.
 
 It is for work whose unit is a population rather than a patient: epidemiology, surveillance and outbreak work, health services research, global health, health policy. Clinical trials and regulatory submissions are deliberately not here; that is the medicine repository.
 
-The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The 128 lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
