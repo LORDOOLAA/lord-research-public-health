@@ -29,9 +29,9 @@ Then follow the route it prints. If you already have a research question, ideati
 
 | Skill | What it does |
 |---|---|
-| `field-epidemiologist` | A senior field-epidemiology review of outbreak-investigation reports and event risk assessments, working through to measures that name an owner, a timeline and an exit criterion. The skill's own instructions are written in Thai. |
+| `field-epidemiologist` | A senior field-epidemiology review of an outbreak-investigation report or an event risk assessment, working through to measures that name an owner, a timeline and an exit criterion. The skill's own instructions are written in Thai. |
 | `lmer-mixed-effects` | Linear mixed-effects model (LMM) analysis in R. |
-| `medical-research` | Medical or health research task — especially when the user needs to find, evaluate, synthesize, or cite scientific literature or find relevant academic or research papers on pubmed, medline, web of science, scopus or google ... |
+| `medical-research` | Finds, weighs and cites the medical literature behind a health claim. |
 | `modelling-paper-writer` | Write, structure, revise or review infectious disease mathematical and statistical modelling papers in the style of the field's best-written work. |
 | `pathogen-variant-surveillance` | Queries public GenSpectrum LAPIS data for pathogen genomic surveillance, current lineage nomenclature, weekly sequence proportions, reporting delays, and descriptive mutation frequencies. |
 | `pyhealth` | Builds and validates PyHealth clinical machine-learning pipelines for EHR, signals, imaging, and medical codes. |
