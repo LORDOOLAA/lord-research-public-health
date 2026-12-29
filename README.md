@@ -4,7 +4,7 @@ The full research lifecycle plus the skills a population-health project runs on:
 
 For A project whose unit is a population rather than a patient: epidemiology, health services research, global health, nursing research, health policy, surveillance and outbreak work.
 
-This repository is self-contained: 6 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `d67fd6b` (d67fd6b866dce621627515ed32f5d143d8ca2208).
+This repository is self-contained: 6 field skills plus 128 lifecycle skills, all in `skills/`. It carries the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
 
 ## Start
 
