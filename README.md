@@ -4,7 +4,7 @@ Six agent skills for a population-health project, on top of the shared research 
 
 It is for work whose unit is a population rather than a patient: epidemiology, surveillance and outbreak work, health services research, global health, health policy. Clinical trials and regulatory submissions are deliberately not here; that is the medicine repository.
 
-The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `c48a990` (c48a990a1b918835e809a68a562548cd81e841ae).
+The six field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `6e1e0f2` (6e1e0f2).
 
 ## Start
 
